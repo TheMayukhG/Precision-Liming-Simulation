@@ -1,4 +1,4 @@
-# Soil pH, Nitrogen Response, and Liming Model — Five-Year Simulation Framework
+# Precision Liming Techniques simulated with Maths and Chemistry
 
 This repository contains an empirical model designed to simulate soil acidification dynamics, nitrogen response under varying pH conditions, and the impact of different liming strategies over a five-year agricultural cycle. The model is calibrated for specific crops and soils using field trial data and aims to provide actionable recommendations for fertilizer and lime application.
 
